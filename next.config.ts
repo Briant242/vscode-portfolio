@@ -1,9 +1,9 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  output: 'export',
   images: {
+    unoptimized: true,
     remotePatterns: [
       { hostname: 'res.cloudinary.com', protocol: 'https' },
       { hostname: 'avatars.githubusercontent.com', protocol: 'https' },
